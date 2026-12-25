@@ -69,6 +69,277 @@ p {
     color: var(--muted);
 }
 
+/* =================================
+   KALAIVANAN LEGACY
+   HOME PAGE DESIGN
+================================= */
+
+/* HEADER */
+
+.header {
+    background: #091827;
+    border-bottom: 1px solid #1e3448;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+.logo span {
+    color: #4cc9ff;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    color: #94a3b8;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4cc9ff;
+}
+
+.menu-toggle {
+    display: none;
+    color: #4cc9ff;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(ellipse at 80% 40%, #123650 0%, transparent 55%),
+        #071321;
+    padding: 90px 0;
+}
+
+.hero-content {
+    max-width: 1200px;
+}
+
+.hero-label,
+.section-label {
+    color: #4cc9ff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: #4cc9ff;
+}
+
+.tagline {
+    font-size: 19px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    max-width: 620px;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: #4cc9ff;
+    border: 1px solid #4cc9ff;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    max-width: 850px;
+    text-align: center;
+}
+
+.intro p:last-child {
+    line-height: 2;
+}
+
+/* SERVICES */
+
+.services-preview {
+    background: #0a1929;
+    text-align: center;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.service-card {
+    padding: 30px 20px;
+    background: #102438;
+    border: 1px solid #1c3a50;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.service-card h3 {
+    font-size: 17px;
+    color: #4cc9ff;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* BRAND MESSAGE */
+
+.brand-message {
+    text-align: center;
+}
+
+.brand-message h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.brand-message p {
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 45px 0;
+    text-align: center;
+    background: #050d17;
+    border-top: 1px solid #1e3448;
+}
+
+.footer h3 {
+    color: #4cc9ff;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .nav-container {
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #091827;
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid #1e3448;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .tagline {
+        font-size: 16px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-message h2 {
+        font-size: 25px;
+    }
+}
+
+
 @media (max-width: 600px) {
     .section {
         padding: 55px 0;
